@@ -1,71 +1,189 @@
-<div align="center">
+<h1 align="center">Hi 🙋‍♂️, I'm <br><strong><span style="color: red;">Wagner Marcellus</span></strong></h1>
+<p align="center">💻 Full Stack Developer | 🚀 Founder of Marcellus7 | 🎨 Creative Mind</p>
 
-# Wagner Marcellus
+---
+<p align="center">
+  <img src="https://img.shields.io/badge/Full%20Stack-Developer-blue?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SaaS%20Builder-Active-orange?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Lead%20Generation-System-green?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/E--learning-Platform-purple?style=for-the-badge"/>
+</p>
 
-**Founder & Full Stack Developer — building digital products, SaaS and automation.**
+## 👨‍💻 About Me
 
-[![Website](https://img.shields.io/badge/marcellus7.com-111111?style=flat-square&logo=googlechrome&logoColor=white)](https://marcellus7.com)
-[![GitHub](https://img.shields.io/badge/GitHub-wagnermarcellus-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/wagnermarcellus)
+- 🧠 Full Stack developer and digital entrepreneur passionate about technology and innovation  
+- 🚀 Founder of **Marcellus7** — an ecosystem of education, agency, SaaS and digital products  
+- 🌍 Haitian based in Brazil — available for freelance work and collaborations  
+- 💡 Focused on building complete products: front-end, back-end, database, payments and deployment  
+- 🎧 I love coding while listening to lo-fi and sipping coffee ☕  
 
 *Faith • Discipline • Creation*
 
+---
+
+## 📊 GitHub Stats
+
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=wagnermarcellus&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=wagnermarcellus&theme=tokyonight&hide_border=true" />
+</p>
+
+<div align="center">
+  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=wagnermarcellus&show_icons=true&theme=tokyonight"/>
+  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=wagnermarcellus&layout=compact&theme=tokyonight"/>
 </div>
 
 ---
 
-## About
+## 📂 Featured Projects
 
-I'm a Haitian entrepreneur and Full Stack developer based in Brazil. I build companies, platforms and systems — not just code. My work sits at the intersection of business strategy, software architecture, AI and automation, turning ideas into products people can actually use and pay for.
+<table>
+  <tr>
+    <td width="45%" valign="top">
 
-## The Marcellus7 Ecosystem
+- 🎓 **[M7 Academy](https://marcellus7.com/academy/)**  
+A complete e-learning platform: public course storefront, student / teacher / admin areas, secure video lessons, per-course checkout with Pix and card, teacher wallet and payouts, certificates and internal notifications.
 
-Founder of **Marcellus7**, a technology ecosystem with focused fronts:
+     </td>
+    <td> <p><strong>🎥Portuguese (🇧🇷)</strong></p>
+      <a href="https://www.youtube.com/watch?v=hM4JzGhmpjg" target="_blank">
+        <img width="150%" src="https://img.youtube.com/vi/hM4JzGhmpjg/hqdefault.jpg" alt="M7 Extension Video in Portuguese Thumbnail" />
+      </a>
+    </td>
+     <td><p><strong>🎥Haitian Creole (🇭🇹)</strong></p>
+      <a href="https://youtu.be/NRtEdwRUG3U" target="_blank">
+        <img width="150%" src="https://img.youtube.com/vi/hM4JzGhmpjg/hqdefault.jpg" alt="M7 Extension Video in Haitian Creole Thumbnail" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-| Front | Focus |
-|---|---|
-| **M7 Academy** | Online education platform — courses, secure video delivery, VIP and per-course access |
-| **M7 Agency** | Marketing, development and digital solutions |
-| **M7 Extension** | Browser extension and digital products |
-| **M7 Growth** | Business growth, marketing and customer acquisition |
-| **M7 Hub** | Systems development and SaaS products |
-| **M7 Marketplace** | Marketplace for products and services |
-| **M7 Shop** | E-commerce |
+- 🔥 **[M7 Extension](https://github.com/wagnermarcellus/M7-Community)** — a productivity Chrome extension built to simplify online tasks.  
+- 🌐 **[Marcellus7](https://marcellus7.com)** — my technology ecosystem: M7 Academy, M7 Agency, M7 Extension, M7 Growth, M7 Hub, M7 Marketplace and M7 Shop.  
+- 🏢 **Indigo Agency** — institutional websites, landing pages, online stores, custom systems, Android apps, digital marketing and SEO.  
+- ✈️ **LVG Turisme** — technology, marketing and digital structuring for travel and assistance between Brazil and Haiti.  
 
-## Other Ventures
+---
+## 💰 Projects That Generate Value
 
-- **Indigo Agency** — institutional websites, landing pages, online stores, custom systems, Android apps, digital marketing and SEO.
-- **Indigo Prospect Pro** — commercial prospecting and business intelligence using Google Maps, Facebook, Instagram and WhatsApp, with CRM and commercial diagnostics. Evolving into a sellable SaaS.
-- **LVG Turisme** — technology, marketing and digital structuring for travel and assistance between Brazil and Haiti.
-- **Nox** — automated dark YouTube channel operated by an AI agent *(in planning)*.
+- 🎓 M7 Academy → e-learning platform with course sales, teacher marketplace and payouts  
+- 🚀 Indigo Prospect Pro → Lead generation & CRM system for real businesses  
+- ⚡ Scalable scraping and prospecting tools using Google Maps, Facebook, Instagram and WhatsApp  
+- 🛒 E-commerce, landing pages and custom systems for clients  
 
-## Stack
+💡 Focus: Building systems that solve problems and generate revenue.
+---
+## 🎯 Current Goals
 
-![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=3178C6)
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=339933)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=4169E1)
-![MySQL](https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=4479A1)
-![WordPress](https://img.shields.io/badge/WordPress-111111?style=flat-square&logo=wordpress&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-111111?style=flat-square&logo=shopify&logoColor=7AB55C)
+- Scaling M7 Academy as a sellable, secure e-learning platform  
+- Growing my audience on Instagram and YouTube  
+- Scaling sales of my M7 Chrome Extension 🚀  
+- Turning Indigo Prospect Pro into a sellable SaaS  
 
-React.js · TypeScript · HTML5 · CSS3 · Node.js · REST APIs · MySQL · PostgreSQL · WordPress · Shopify · Git & GitHub · AI & Automation · Google Ads · Meta Ads
+---
 
-## Education
+## 💻 Tech Stack & Tools
 
-- **Systems Analysis and Development (ADS)** — Universidade de Marília (UNIMAR)
-- **Software Engineering** — Universidade de Marília (UNIMAR)
-- **Harvard CS50x** — completed in 2021
+<p align="center">
 
-## Languages
+<!-- Core -->
+<img alt="JavaScript" height="30" src="https://skillicons.dev/icons?i=js" />
+<img alt="TypeScript" height="30" src="https://skillicons.dev/icons?i=ts" />
+<img alt="React" height="30" src="https://skillicons.dev/icons?i=react" />
+<img alt="Vite" height="30" src="https://skillicons.dev/icons?i=vite" />
+<img alt="Tailwind CSS" height="30" src="https://skillicons.dev/icons?i=tailwind" />
 
-French (native) · Haitian Creole (native) · Portuguese (fluent) · English (advanced)
+<!-- Front -->
+<img alt="HTML" height="30" src="https://skillicons.dev/icons?i=html" />
+<img alt="CSS" height="30" src="https://skillicons.dev/icons?i=css" />
 
-## What I'm Building Toward
+<!-- Back -->
+<img alt="Node.js" height="30" src="https://skillicons.dev/icons?i=nodejs" />
+<img alt="Supabase" height="30" src="https://skillicons.dev/icons?i=supabase" />
+<img alt="PostgreSQL" height="30" src="https://skillicons.dev/icons?i=postgres" />
+<img alt="MySQL" height="30" src="https://skillicons.dev/icons?i=mysql" />
 
-Profitable, scalable digital companies. SaaS products with real users. Systems that run while I sleep — built with discipline, security and long-term vision.
+<!-- Tools -->
+<img alt="Git" height="30" src="https://skillicons.dev/icons?i=git" />
+<img alt="GitHub" height="30" src="https://skillicons.dev/icons?i=github" />
+<img alt="VSCode" height="30" src="https://skillicons.dev/icons?i=vscode" />
+<img alt="WordPress" height="30" src="https://skillicons.dev/icons?i=wordpress" />
 
-<div align="center">
+</p>
 
-**[marcellus7.com](https://marcellus7.com)**
+<p align="center">
 
-</div>
+<!-- Automation -->
+<img alt="Chrome Extensions" height="30" src="https://img.icons8.com/color/48/chrome--v1.png"/>
+
+</p>
+
+<p align="center">
+React · TypeScript · Vite · Tailwind CSS · Zustand · React Router · HTML5 · CSS3 · Node.js · REST APIs · Supabase · PostgreSQL · MySQL · Edge Functions · Capacitor · PWA · WordPress · Shopify · Git & GitHub
+</p>
+
+---
+
+## 📱 Socials
+
+<p align="center">
+  <a href="https://marcellus7.com" target="_blank">
+    <img src="https://img.shields.io/badge/marcellus7.com-111111?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://www.youtube.com/channel/UClryV4M_USYFKxl8r1zi3Gw" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/wagnermarcellus" target="_blank">
+    <img src="https://img.shields.io/badge/-Instagram-DE4499F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:wagnermarcellus@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://br.linkedin.com/in/wagner-marcellus-2340b5173" target="_blank">
+    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://x.com/solowagner" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=twitter&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 📚 Certifications
+
+- 🎓 **CS50: Introduction to Computer Science** – Harvard University (edX)  
+- 🎓 **The Complete Web Development Bootcamp** – Dr. Angela Yu (Udemy)  
+- 🎓 **Digital Marketing** – Universidade de São Paulo (USP - EAD)
+- 🎓 **Technical Course in Systems Development** – SENAI São José - SC (Expected: December 2026)
+- 🎓 **Systems Analysis and Development (ADS) & Software Engineering** – Universidade de Marília (UNIMAR)
+
+---
+
+## 🌍 Language Skills
+
+<p align="center">
+  <img height="30" width="40" src="https://www.countryflags.com/wp-content/uploads/united-states-of-america-flag-png-large.png" alt="English" title="English" />
+  <img height="30" width="40" src="https://cdn.countryflags.com/thumbs/france/flag-400.png" alt="French" title="Français" />
+  <img height="30" width="40" src="https://cdn.countryflags.com/thumbs/portugal/flag-800.png" alt="Portuguese" title="Português" />
+  <img height="30" width="40" src="https://cdn.countryflags.com/thumbs/haiti/flag-800.png" alt="Creole" title="Kreyòl Ayisyen" />
+</p>
+
+---
+
+## 🐍 GitHub Snake Animation
+
+<p align="center">
+  <img src="https://github.com/wagnermarcellus/rocket/blob/d0ffa012b453544634a59b6d4edda43e866986b8/github-contribution-grid-snake.svg" alt="Snake animation" />
+</p>
+
+---
+
+<p align="center">✨ <em>"Coding is not just my job, it's my passion!"</em> ✨</p>
+
+<p align="right">
+  <img src="https://avatars.githubusercontent.com/u/61642256?v=4" height="150" alt="Wagner Marcellus" />
+</p>
