@@ -33,39 +33,24 @@
 </p>
 
 <div align="center">
-  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=wagnermarcellus&show_icons=true&theme=tokyonight"/>
-  <img height="160em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=wagnermarcellus&layout=compact&theme=tokyonight"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=wagnermarcellus&show_icons=true&theme=tokyonight"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wagnermarcellus&layout=compact&theme=tokyonight"/>
 </div>
 
 ---
 
 ## 📂 Featured Projects
 
-<table>
-  <tr>
-    <td width="45%" valign="top">
+- 🎓 **[M7 Academy](https://marcellus7.com/academy/)** — complete e-learning platform: public course storefront, student / teacher / admin areas, secure video lessons, per-course checkout with Pix and card, teacher wallet and payouts, certificates and internal notifications.  
+- 🚀 **Indigo Prospect Pro** — lead generation and CRM system for real businesses, built with JavaScript.  
+- ✈️ **LVG Agendamento** — scheduling automation and monitoring system for consular appointments.  
+- 🌐 **[Marcellus7](https://marcellus7.com)** — technology ecosystem: M7 Academy, M7 Agency, M7 Extension, M7 Growth, M7 Hub, M7 Marketplace and M7 Shop.  
+- 🧩 **[Kanban](https://github.com/wagnermarcellus/kanban)** — task management board built with JavaScript.  
+- 🍱 **[Marmita](https://github.com/wagnermarcellus/marmita)** — TypeScript application for meal-order management.  
+- ⚡ **[Eletro Calculator](https://github.com/wagnermarcellus/eletro-calculator)** — Ohm's law calculator.  
 
-- 🎓 **[M7 Academy](https://marcellus7.com/academy/)**  
-A complete e-learning platform: public course storefront, student / teacher / admin areas, secure video lessons, per-course checkout with Pix and card, teacher wallet and payouts, certificates and internal notifications.
 
-     </td>
-    <td> <p><strong>🎥Portuguese (🇧🇷)</strong></p>
-      <a href="https://www.youtube.com/watch?v=hM4JzGhmpjg" target="_blank">
-        <img width="150%" src="https://img.youtube.com/vi/hM4JzGhmpjg/hqdefault.jpg" alt="M7 Extension Video in Portuguese Thumbnail" />
-      </a>
-    </td>
-     <td><p><strong>🎥Haitian Creole (🇭🇹)</strong></p>
-      <a href="https://youtu.be/NRtEdwRUG3U" target="_blank">
-        <img width="150%" src="https://img.youtube.com/vi/hM4JzGhmpjg/hqdefault.jpg" alt="M7 Extension Video in Haitian Creole Thumbnail" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-- 🔥 **[M7 Extension](https://github.com/wagnermarcellus/M7-Community)** — a productivity Chrome extension built to simplify online tasks.  
-- 🌐 **[Marcellus7](https://marcellus7.com)** — my technology ecosystem: M7 Academy, M7 Agency, M7 Extension, M7 Growth, M7 Hub, M7 Marketplace and M7 Shop.  
 - 🏢 **Indigo Agency** — institutional websites, landing pages, online stores, custom systems, Android apps, digital marketing and SEO.  
-- ✈️ **LVG Turisme** — technology, marketing and digital structuring for travel and assistance between Brazil and Haiti.  
 
 ---
 ## 💰 Projects That Generate Value
@@ -166,18 +151,19 @@ React · TypeScript · Vite · Tailwind CSS · Zustand · React Router · HTML5 
 ## 🌍 Language Skills
 
 <p align="center">
-  <img height="30" width="40" src="https://www.countryflags.com/wp-content/uploads/united-states-of-america-flag-png-large.png" alt="English" title="English" />
-  <img height="30" width="40" src="https://cdn.countryflags.com/thumbs/france/flag-400.png" alt="French" title="Français" />
-  <img height="30" width="40" src="https://cdn.countryflags.com/thumbs/portugal/flag-800.png" alt="Portuguese" title="Português" />
-  <img height="30" width="40" src="https://cdn.countryflags.com/thumbs/haiti/flag-800.png" alt="Creole" title="Kreyòl Ayisyen" />
+  <img height="30" src="https://flagcdn.com/w80/us.png" alt="English" title="English" />
+  <img height="30" src="https://flagcdn.com/w80/fr.png" alt="French" title="Français" />
+  <img height="30" src="https://flagcdn.com/w80/br.png" alt="Portuguese" title="Português" />
+  <img height="30" src="https://flagcdn.com/w80/ht.png" alt="Haitian Creole" title="Kreyòl Ayisyen" />
 </p>
+<p align="center">English · Français · Português · Kreyòl Ayisyen</p>
 
 ---
 
 ## 🐍 GitHub Snake Animation
 
 <p align="center">
-  <img src="https://github.com/wagnermarcellus/rocket/blob/d0ffa012b453544634a59b6d4edda43e866986b8/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/wagnermarcellus/wagnermarcellus/output/github-contribution-grid-snake.svg" alt="Snake animation" />
 </p>
 
 ---
